@@ -1,5 +1,5 @@
 ** Update May 2020
-The docs are not built and deployed automatically by Travis CI. See [.travis.yml](.travis.yml). 
+The docs are not built and deployed automatically by Travis CI. See .travis.yml.
 
 
 These are instructions for how to update the documentation on our github website:
